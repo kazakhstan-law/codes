@@ -20,3 +20,12 @@ version_date:
   rus: 1998-03-19
 source:
   rus: https://zan.gov.kz/client/#!/doc/831/rus/19.03.1998
+repealed_on: 2001-01-01
+repealed_by:
+  code: '6585'
+  key: U000000421_
+  requisite: Указ Президента Республики Казахстан от 28 июля 2000 года N 421
+  title:
+    rus: Об упразднении специальной экономической зоны города Астаны
+    kaz: Астана қаласының арнайы экономикалық аймағын тарату туралы
+  link: https://zan.gov.kz/client/#!/doc/6585/rus
