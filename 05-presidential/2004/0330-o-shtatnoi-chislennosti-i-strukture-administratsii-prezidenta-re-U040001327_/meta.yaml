@@ -49,17 +49,17 @@ versions:
   - rus
   cause:
     code: U060000051_
+- date: 2006-04-19
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: U060000097_
 version_date:
-  kaz: 2006-01-28
-  rus: 2006-01-28
+  kaz: 2006-04-19
+  rus: 2006-04-19
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/19180/kaz/28.01.2006
-  rus: https://zan.gov.kz/client/#!/doc/19180/rus/28.01.2006
+  kaz: https://zan.gov.kz/client/#!/doc/19180/kaz/19.04.2006
+  rus: https://zan.gov.kz/client/#!/doc/19180/rus/19.04.2006
 caused_by:
-  code: '26750'
-  key: U060000051_
-  requisite: Указ Президента Республики Казахстан от 28 января 2006 года N 51
-  title:
-    rus: О внесении изменения в Указ Президента Республики Казахстан от 31 марта 2004 года N 1327
-    kaz: Қазақстан Республикасы Президентінің 2004 жылғы 31 наурыздағы N 1327 Жарлығына өзгеріс енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/26750/rus
+  code: U060000097_
