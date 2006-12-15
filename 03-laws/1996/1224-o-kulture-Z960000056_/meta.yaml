@@ -22,3 +22,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/104418/kaz/24.12.1996
   rus: https://zan.gov.kz/client/#!/doc/104418/rus/24.12.1996
+repealed_on: 2006-12-26
+repealed_by:
+  code: '30774'
+  key: Z060000207_
+  requisite: Закон Республики Казахстан от 15 декабря 2006 года № 207
+  title:
+    rus: О культуре
+    kaz: Мәдениет туралы
+  link: https://zan.gov.kz/client/#!/doc/30774/rus
