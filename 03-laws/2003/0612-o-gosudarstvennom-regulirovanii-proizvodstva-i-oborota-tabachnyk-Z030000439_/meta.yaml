@@ -31,10 +31,26 @@ versions:
   cause:
     code: '30682'
     key: Z060000201_
+- date: 2007-01-01
+  portal_date: 2006-12-11
+  languages:
+  - rus
+  cause:
+    code: '30682'
+    key: Z060000201_
+- date: 2007-01-01
+  portal_date: 2006-12-12
+  languages:
+  - kaz
+  cause:
+    code: '30682'
+    key: Z060000201_
 version_date:
-  kaz: 2006-12-11
+  kaz: 2006-12-12
+  rus: 2006-12-11
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/15828/kaz/11.12.2006
+  kaz: https://zan.gov.kz/client/#!/doc/15828/kaz/12.12.2006
+  rus: https://zan.gov.kz/client/#!/doc/15828/rus/11.12.2006
 caused_by:
   code: '30682'
   key: Z060000201_
