@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/19346/kaz/07.04.2004
   rus: https://zan.gov.kz/client/#!/doc/19346/rus/07.04.2004
+repealed_on: 2008-01-01
+repealed_by:
+  code: '34339'
+  key: Z070000301_
+  requisite: Закон Республики Казахстан от 21 июля 2007 года № 301
+  title:
+    rus: О безопасности пищевой продукции
+    kaz: Тамақ өнімдерінің қауіпсіздігі туралы
+  link: https://zan.gov.kz/client/#!/doc/34339/rus
