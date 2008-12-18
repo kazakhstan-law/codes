@@ -171,17 +171,21 @@ versions:
   also_caused_by:
   - code: '40646'
     key: Z080000066_
+- date: 2008-12-18
+  portal_date: 2008-11-21
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '42469'
+    key: Z080000089_
 version_date:
-  kaz: 2008-07-05
-  rus: 2008-07-05
+  kaz: 2008-11-21
+  rus: 2008-11-21
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/19551/kaz/05.07.2008
-  rus: https://zan.gov.kz/client/#!/doc/19551/rus/05.07.2008
+  kaz: https://zan.gov.kz/client/#!/doc/19551/kaz/21.11.2008
+  rus: https://zan.gov.kz/client/#!/doc/19551/rus/21.11.2008
 caused_by:
-  code: '40643'
-  key: Z080000060_
-repealed_on: 2009-01-01
-repealed_by:
   code: '42469'
   key: Z080000089_
   requisite: Закон Республики Казахстан от 21 ноября 2008 года № 89-IV
