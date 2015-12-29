@@ -25,3 +25,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/76547/kaz/13.01.2014
   rus: https://zan.gov.kz/client/#!/doc/76547/rus/13.01.2014
+repealed_on: 2016-01-01
+repealed_by:
+  code: '96914'
+  key: U1500000152
+  requisite: Указ Президента Республики Казахстан от 29 декабря 2015 года № 152
+  title:
+    rus: О некоторых вопросах прохождения государственной службы
+    kaz: Мемлекеттік қызмет өткерудің кейбір мәселелері туралы
+  link: https://zan.gov.kz/client/#!/doc/96914/rus
