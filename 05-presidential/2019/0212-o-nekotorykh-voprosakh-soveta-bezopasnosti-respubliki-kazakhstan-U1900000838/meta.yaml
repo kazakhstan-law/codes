@@ -19,9 +19,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2019-06-01
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '132147'
+    key: U1900000057
 version_date:
-  kaz: 2019-02-12
-  rus: 2019-02-12
+  kaz: 2019-06-01
+  rus: 2019-06-01
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/130911/kaz/12.02.2019
-  rus: https://zan.gov.kz/client/#!/doc/130911/rus/12.02.2019
+  kaz: https://zan.gov.kz/client/#!/doc/130911/kaz/01.06.2019
+  rus: https://zan.gov.kz/client/#!/doc/130911/rus/01.06.2019
+caused_by:
+  code: '132147'
+  key: U1900000057
+  requisite: Указ Президента Республики Казахстан от 1 июня 2019 года № 57
+  title:
+    rus: О внесении изменений и дополнений в некоторые акты Президента Республики Казахстан
+    kaz: Қазақстан Республикасы Президентінің кейбір актілеріне өзгерістер мен толықтырулар енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/132147/rus
