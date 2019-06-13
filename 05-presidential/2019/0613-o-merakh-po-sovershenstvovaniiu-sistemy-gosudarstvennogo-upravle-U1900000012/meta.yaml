@@ -1,0 +1,27 @@
+key: U1900000012
+akn: /akn/kz/act/2019-06-13/U1900000012
+act_code: '132455'
+requisite: Указ Президента Республики Казахстан от 13 июня 2019 года № 12
+title:
+  rus: О мерах по совершенствованию системы государственного управления
+  kaz: Мемлекеттік басқару жүйесін жетілдіру жөніндегі шаралар туралы
+form: УКАЗ
+type_codes:
+- ДОП
+- ИЗМ
+- УКАЗ
+approved_on: 2019-06-13
+in_force_from: 2019-06-13
+approved_by:
+- '101000000000'
+versions:
+- date: 2019-06-13
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2019-06-13
+  rus: 2019-06-13
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/132455/kaz/13.06.2019
+  rus: https://zan.gov.kz/client/#!/doc/132455/rus/13.06.2019
