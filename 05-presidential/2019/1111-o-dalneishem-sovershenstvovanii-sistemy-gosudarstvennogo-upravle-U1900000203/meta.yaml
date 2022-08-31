@@ -55,12 +55,19 @@ versions:
   cause:
     code: '170542'
     key: U2200000972
+- date: 2022-08-31
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '170542'
+    key: U2200000972
 version_date:
-  kaz: 2022-08-09
-  rus: 2022-08-09
+  kaz: 2022-08-31
+  rus: 2022-08-31
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/135979/kaz/09.08.2022
-  rus: https://zan.gov.kz/client/#!/doc/135979/rus/09.08.2022
+  kaz: https://zan.gov.kz/client/#!/doc/135979/kaz/31.08.2022
+  rus: https://zan.gov.kz/client/#!/doc/135979/rus/31.08.2022
 caused_by:
   code: '170542'
   key: U2200000972
