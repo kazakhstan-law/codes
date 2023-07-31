@@ -19,9 +19,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2023-07-31
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '184506'
+    key: U2300000290
 version_date:
-  kaz: 2019-07-22
-  rus: 2019-07-22
+  kaz: 2023-07-31
+  rus: 2023-07-31
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/133361/kaz/22.07.2019
-  rus: https://zan.gov.kz/client/#!/doc/133361/rus/22.07.2019
+  kaz: https://zan.gov.kz/client/#!/doc/133361/kaz/31.07.2023
+  rus: https://zan.gov.kz/client/#!/doc/133361/rus/31.07.2023
+caused_by:
+  code: '184506'
+  key: U2300000290
+  requisite: Указ Президента Республики Казахстан от 31 июля 2023 года № 290
+  title:
+    rus: О некоторых вопросах кадровой политики в системе органов государственной власти
+    kaz: Мемлекеттік билік органдары жүйесіндегі кадр саясатының кейбір мәселелері туралы
+  link: https://zan.gov.kz/client/#!/doc/184506/rus
