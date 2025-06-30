@@ -1,0 +1,26 @@
+key: U2500000927
+akn: /akn/kz/act/2025-06-30/U2500000927
+act_code: '211892'
+requisite: Указ Президента Республики Казахстан от 30 июня 2025 года № 927
+title:
+  rus: О мерах по совершенствованию системы государственного управления
+  kaz: Мемлекеттік басқару жүйесін жетілдіру жөніндегі шаралар туралы
+form: УКАЗ
+type_codes:
+- ИЗМ
+- УКАЗ
+approved_on: 2025-06-30
+in_force_from: 2025-06-30
+approved_by:
+- '101000000000'
+versions:
+- date: 2025-06-30
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2025-06-30
+  rus: 2025-06-30
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/211892/kaz/30.06.2025
+  rus: https://zan.gov.kz/client/#!/doc/211892/rus/30.06.2025
