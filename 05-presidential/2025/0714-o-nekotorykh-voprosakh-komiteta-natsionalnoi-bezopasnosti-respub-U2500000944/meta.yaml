@@ -40,17 +40,24 @@ versions:
   cause:
     code: '230257'
     key: U2600001465
+- date: 2026-11-30
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '232682'
+    key: U2600001581
 version_date:
-  kaz: 2026-09-17
-  rus: 2026-09-17
+  kaz: 2026-11-30
+  rus: 2026-11-30
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/212368/kaz/17.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/212368/rus/17.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/212368/kaz/30.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/212368/rus/30.11.2026
 caused_by:
-  code: '230257'
-  key: U2600001465
-  requisite: Указ Президента Республики Казахстан от 17 сентября 2026 года № 1465
+  code: '232682'
+  key: U2600001581
+  requisite: Указ Президента Республики Казахстан от 30 ноября 2026 года № 1581
   title:
     rus: О внесении изменений и дополнений в некоторые указы Президента Республики Казахстан
     kaz: Қазақстан Республикасы Президентінің кейбір жарлықтарына өзгерістер мен толықтырулар енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/230257/rus
+  link: https://zan.gov.kz/client/#!/doc/232682/rus
