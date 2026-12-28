@@ -40,11 +40,25 @@ versions:
   - rus
   cause:
     code: '232620'
+- date: 2026-12-28
+  portal_date: 2026-12-04
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233101'
+    key: V2600040609
 version_date:
-  kaz: 2026-11-24
-  rus: 2026-11-24
+  kaz: 2026-12-04
+  rus: 2026-12-04
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/88003/kaz/24.11.2026
-  rus: https://zan.gov.kz/client/#!/doc/88003/rus/24.11.2026
+  kaz: https://zan.gov.kz/client/#!/doc/88003/kaz/04.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/88003/rus/04.12.2026
 caused_by:
-  code: '232620'
+  code: '233101'
+  key: V2600040609
+  requisite: Приказ Министра энергетики Республики Казахстан от 4 декабря 2026 года № 490-н/қ. Зарегистрирован в Министерстве юстиции Республики Казахстан 10 декабря 2026 года № 40609
+  title:
+    rus: О внесении изменений в некоторые приказы Министра энергетики Республики Казахстан
+    kaz: Қазақстан Республикасы Энергетика министрінің кейбір бұйрықтарына өзгерістер енгізу туралы
+  link: https://zan.gov.kz/client/#!/doc/233101/rus
